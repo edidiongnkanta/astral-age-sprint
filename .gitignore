@@ -1,0 +1,5 @@
+still-*.png
+build/shot-*.mp4
+build/shots.txt
+build/score.wav
+__pycache__/
